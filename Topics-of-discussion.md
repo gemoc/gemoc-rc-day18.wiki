@@ -1,2 +1,3 @@
+- merge of the multi-dimensional and multi-branch timelines / execution traces
 - "quality" process: changelogs, etc. 
 - "release" process: periodicity, tasks, documentation, communication...
