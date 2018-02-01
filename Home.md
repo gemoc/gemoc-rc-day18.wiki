@@ -4,3 +4,8 @@ The GEMOC RC Day 2018 is part of the [EclipseCon France Unconference](https://ww
 - [Program](./Program)
 - [Venue](./Venue)
 - [Participants](./Participants)
+
+
+***
+REGISTRATION:  TODO
+***
