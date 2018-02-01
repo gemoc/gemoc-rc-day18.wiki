@@ -1,5 +1,6 @@
 Welcome to the gemoc-rc-day18 wiki!
 
 - [Topics of discussion](./Topics-of-discussion)
-- [Program]()
-- [Participants]()
+- [Program](./Program)
+- [Venue](./Venue)
+- [Participants](./Participants)
