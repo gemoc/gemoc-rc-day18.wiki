@@ -1,4 +1,4 @@
-## Monday, June 11th, 2018 (09h-18h)
+Monday, June 11th, 2018 (09h-18h)
 
 ### Morning
 
