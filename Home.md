@@ -4,4 +4,4 @@ Welcome to the gemoc-rc-day18 wiki! You can find the relevant information to att
 - [Venue](./Venue)
 - [Participants](./Participants)
 
-The GEMOC RC Day 2018 is part of the EclipseCon France Unconference.
+The GEMOC RC Day 2018 is part of the [EclipseCon France Unconference](https://www.eclipsecon.org/france2018/unconference).
