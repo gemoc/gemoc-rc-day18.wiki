@@ -7,7 +7,7 @@ Monday, June 11th, 2018 (09h-18h)
   - 11:00-12:00: Tutorial (developer): how to develop on the GEMOC Studio
 - 10:00-12:00: Session #2: technical meeting for GEMOC developers (see [topics of discussion](https://github.com/gemoc/gemoc-rc-day18/wiki/Topics-of-discussion))
 - 12:00-14:00: lunch
-- 14:00-14:30: Recent achievements, and Current concerns
-- 14:30-15:30: Roadmap and processes (discussions)
+- 14:00-14:30: Recent achievements, and current concerns
+- 14:30-15:30: Roadmap and processes (discussions and votes)
 - 15:30-16:00: coffee break
-- 16:00-18:00: ??? code camp ???
+- 16:00-18:00: Roadmap and processes (discussions and votes), and code camp
