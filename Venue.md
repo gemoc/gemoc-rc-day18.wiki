@@ -1,5 +1,1 @@
-[INPT ENSEEIHT](https://www.google.fr/maps/place/INP-ENSEEIHT/@43.6020384,1.4522147,17z/data=!3m1!4b1!4m5!3m4!1s0x12aebc90e5abb5e5:0x3affd3008b8b9f03!8m2!3d43.6020384!4d1.4544087?hl=fr), Building F, 4th floor, _Salle du conseil_,
-
-2 Rue Charles Camichel, 31000 Toulouse, 
-
-France
+The GEMOC Hackathon 2018 is part of the [Unconference at EclipseCon France 2018](https://www.eclipsecon.org/france2018/conference/schedule/session/2018-06-12), in Toulouse, France. It takes place in the room Bruxelles at [Hotel Pullman](https://www.google.com/maps/place/Hotel+Pullman+Toulouse+Centre/@43.6084913,1.4513373,17z/data=!3m1!4b1!4m5!3m4!1s0x12aebc97fba58c05:0x8505414193da2290!8m2!3d43.6084874!4d1.453526), Tuesday, June 12th, 2018, from 09h30 to 17h. 
