@@ -5,4 +5,5 @@
 - documentation of the developer/user rules (how  to report a bug, check its satisfiability)
 - decision process
 - publicity  / dissemination of the results and news
+- protocols of the modeling workbench and the language workbench
 - misc: graphical charter, 
