@@ -6,4 +6,5 @@
 - decision process
 - publicity  / dissemination of the results and news
 - protocols and modularity of the modeling workbench and the language workbench
+- how to eat our own food, mostly to use the modeling workbench and test it, report bugs, etc.
 - misc: graphical charter, 
