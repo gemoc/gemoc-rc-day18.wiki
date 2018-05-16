@@ -2,4 +2,5 @@
 - "quality" process: changelogs, etc. 
 - "release" process: periodicity, tasks, documentation, communication...
 - stability / test of the studio
+- decision process
 - misc: graphical charter, 
