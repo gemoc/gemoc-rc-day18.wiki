@@ -4,7 +4,7 @@ Tuesday, June 12th, 2018 (09h30-17h)
 - 09:30-10:00: Opening
 - 10:00-11:00: Tutorial (user): how to use the GEMOC Studio
 - 11:00-12:00: Tutorial (developer): how to develop on the GEMOC Studio
-- 12:00-12:30: Wrap-up
+- 12:00-12:30: Wrap-up and open questions
 - 12:00-14:00: lunch
 - 14:00-14:30: Recent achievements, and current concerns (see [topics of discussion](https://github.com/gemoc/gemoc-rc-day18/wiki/Topics-of-discussion))
 - 14:30-15:30: Roadmap and processes (discussions and votes)
