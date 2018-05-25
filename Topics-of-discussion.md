@@ -4,7 +4,7 @@
 - stability / test of the studio
 - documentation of the developer/user rules (how  to report a bug, check its satisfiability)
 - decision process
-- publicity  / dissemination of the results and news
+- publicity  / dissemination of the results and news, website management
 - protocols and modularity of the modeling workbench and the language workbench
 - how to eat our own food, mostly to use the modeling workbench and test it, report bugs, etc.
 - misc: graphical charter, 
