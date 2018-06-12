@@ -7,6 +7,7 @@ Organizational topics:
 - misc: graphical charter
 
 Technical topics:
+- extensibility of the studio
 - protocols and modularity of the modeling workbench and the language workbench
 - merge of the multi-dimensional and multi-branch timelines / execution traces
 - how to eat our own food, mostly to use the modeling workbench and test it, report bugs, etc.
