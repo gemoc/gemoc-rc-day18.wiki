@@ -11,3 +11,4 @@ Technical topics:
 - protocols and modularity of the modeling workbench and the language workbench
 - merge of the multi-dimensional and multi-branch timelines / execution traces
 - how to eat our own food, mostly to use the modeling workbench and test it, report bugs, etc.
+- opening/easing integration of papyrus tooling
